@@ -1,0 +1,12 @@
+[package]
+name = "Convertion"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+#json
+#ffmpeg 
+#sending
+#tokio 
+#cool cli or gui probly cli more
+
